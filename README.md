@@ -65,3 +65,10 @@ Proporciona links directos a organizaciones verificadas:
 
 ### 4. **Juego Interactivo "Recolector de Alimentos"**
 
+## 🚀 Cómo Usar
+
+### Instalación Local
+1. Clona o descarga el repositorio
+2. Abre `index.html` en tu navegador
+3. No requiere instalación de dependencias ni servidor
+
